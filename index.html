@@ -267,6 +267,77 @@
             color: var(--text);
         }
 
+        /* Experience */
+        .experience-card {
+            border-left: 4px solid #f97316;
+            background: linear-gradient(
+                    140deg,
+                    rgba(249,115,22,0.16),
+                    rgba(255,255,255,0.03)
+            );
+        }
+
+        .experience-card:hover {
+            box-shadow: 0 14px 28px rgba(249,115,22,0.15);
+        }
+
+        .experience-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .experience-company {
+            color: #fdba74;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        .experience-meta {
+            color: var(--subtext);
+            font-size: 0.95rem;
+            text-align: right;
+            min-width: 230px;
+        }
+
+        .experience-block {
+            margin-top: 20px;
+        }
+
+        .experience-block h4 {
+            color: #fb923c;
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .experience-list {
+            margin-left: 18px;
+            color: var(--subtext);
+        }
+
+        .experience-list li {
+            margin-bottom: 8px;
+        }
+
+        .experience-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .experience-tech span {
+            display: inline-block;
+            padding: 7px 14px;
+            border-radius: 999px;
+            border: 1px solid rgba(249,115,22,0.4);
+            background: rgba(249,115,22,0.12);
+            color: #fed7aa;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
         /* Footer */
         footer {
             text-align: center;
@@ -336,6 +407,12 @@
                 padding: 6px 12px;
             }
 
+            .experience-meta {
+                text-align: left;
+                min-width: 0;
+                font-size: 0.9rem;
+            }
+
             footer {
                 margin-top: 60px;
                 text-align: center;
@@ -354,6 +431,7 @@
     <nav>
         <h3>Kumar Aryan</h3>
         <div>
+            <a href="#experience">Experience</a>
             <a href="https://github.com/witharyank" target="_blank">GitHub</a>
             <a href="https://www.linkedin.com/in/kumar-aryan-7777b631b/" target="_blank">LinkedIn</a>
             <a href="mailto:kraryan2028@gmail.com">Email</a>
@@ -487,6 +565,39 @@
             </div>
 
 
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+        <h2>Experience</h2>
+        <div class="card experience-card">
+            <div class="experience-head">
+                <div>
+                    <h3>Software Intern</h3>
+                    <p class="experience-company">Alexy Cares Pharmaceuticals Pvt. Ltd.</p>
+                </div>
+                <p class="experience-meta">May 2025 - July 2025<br>New Delhi, India</p>
+            </div>
+
+            <div class="experience-block">
+                <h4>Responsibilities</h4>
+                <ul class="experience-list">
+                    <li>Optimized Warehouse Management System (WMS) to improve inventory tracking and order processing</li>
+                    <li>Enhanced billing workflows to streamline transaction handling</li>
+                    <li>Performed system testing and debugging to improve performance</li>
+                    <li>Collaborated with cross-functional teams to analyze and improve business processes</li>
+                </ul>
+            </div>
+
+            <div class="experience-block">
+                <h4>Tech Stack</h4>
+                <div class="experience-tech">
+                    <span>Java</span>
+                    <span>SQL</span>
+                    <span>DBMS</span>
+                </div>
+            </div>
         </div>
     </section>
 
